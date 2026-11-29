@@ -583,6 +583,7 @@ One problem → One pattern → One step forward.
 | [0543-diameter-of-binary-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0687-longest-univalue-path) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -595,6 +596,7 @@ One problem → One pattern → One step forward.
 | [0199-binary-tree-right-side-view](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0226-invert-binary-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Tree
 |  |
 | ------- |
@@ -622,6 +624,7 @@ One problem → One pattern → One step forward.
 | [0543-diameter-of-binary-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0687-longest-univalue-path) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -643,6 +646,7 @@ One problem → One pattern → One step forward.
 | [0543-diameter-of-binary-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0687-longest-univalue-path) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## DP on Trees
 |  |
 | ------- |
@@ -662,6 +666,7 @@ One problem → One pattern → One step forward.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Pigeonhole Principle
 |  |
 | ------- |
