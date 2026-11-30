@@ -213,6 +213,7 @@ One problem → One pattern → One step forward.
 | [0922-sort-array-by-parity-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -498,6 +499,7 @@ One problem → One pattern → One step forward.
 | [0445-add-two-numbers-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0445-add-two-numbers-ii) |
 | [0705-design-hashset](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0876-middle-of-the-linked-list) |
+| [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
 | [1472-design-browser-history](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1472-design-browser-history) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -520,6 +522,7 @@ One problem → One pattern → One step forward.
 | [0145-binary-tree-postorder-traversal](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0445-add-two-numbers-ii) |
+| [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
 | [1472-design-browser-history](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1472-design-browser-history) |
 ## Heap (Priority Queue)
 |  |
@@ -679,4 +682,8 @@ One problem → One pattern → One step forward.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0287-find-the-duplicate-number) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
