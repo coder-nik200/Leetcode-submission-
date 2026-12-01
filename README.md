@@ -438,6 +438,7 @@ One problem → One pattern → One step forward.
 | [0206-reverse-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0509-fibonacci-number) |
+| [2487-remove-nodes-from-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2487-remove-nodes-from-linked-list) |
 ## Memoization
 |  |
 | ------- |
@@ -503,6 +504,7 @@ One problem → One pattern → One step forward.
 | [1472-design-browser-history](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1472-design-browser-history) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2487-remove-nodes-from-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -524,6 +526,7 @@ One problem → One pattern → One step forward.
 | [0445-add-two-numbers-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0445-add-two-numbers-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
 | [1472-design-browser-history](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1472-design-browser-history) |
+| [2487-remove-nodes-from-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2487-remove-nodes-from-linked-list) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -686,4 +689,5 @@ One problem → One pattern → One step forward.
 |  |
 | ------- |
 | [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2487-remove-nodes-from-linked-list) |
 <!---LeetCode Topics End-->
