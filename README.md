@@ -206,6 +206,7 @@ One problem → One pattern → One step forward.
 | [0540-single-element-in-a-sorted-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0705-design-hashset](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0705-design-hashset) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0817-linked-list-components](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0817-linked-list-components) |
 | [0875-koko-eating-bananas](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0905-sort-array-by-parity) |
@@ -248,6 +249,7 @@ One problem → One pattern → One step forward.
 | [0349-intersection-of-two-arrays](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0705-design-hashset](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0705-design-hashset) |
+| [0817-linked-list-components](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0817-linked-list-components) |
 | [0904-fruit-into-baskets](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0904-fruit-into-baskets) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2418-sort-the-people](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2418-sort-the-people) |
@@ -504,6 +506,7 @@ One problem → One pattern → One step forward.
 | [0328-odd-even-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0445-add-two-numbers-ii) |
 | [0705-design-hashset](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0705-design-hashset) |
+| [0817-linked-list-components](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0876-middle-of-the-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
 | [1472-design-browser-history](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1472-design-browser-history) |
