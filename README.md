@@ -223,6 +223,7 @@ One problem → One pattern → One step forward.
 | [1539-kth-missing-positive-number](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1901-find-a-peak-element-ii) |
+| [1929-concatenation-of-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -378,6 +379,7 @@ One problem → One pattern → One step forward.
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0258-add-digits) |
+| [1929-concatenation-of-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Number Theory
