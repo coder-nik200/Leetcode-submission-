@@ -177,6 +177,7 @@ One problem → One pattern → One step forward.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0073-set-matrix-zeroes) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -425,6 +426,7 @@ One problem → One pattern → One step forward.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0152-maximum-product-subarray) |
@@ -466,6 +468,7 @@ One problem → One pattern → One step forward.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0410-split-array-largest-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Sliding Window
