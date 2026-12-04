@@ -220,6 +220,7 @@ One problem → One pattern → One step forward.
 | [1300-sum-of-mutated-array-closest-to-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1472-design-browser-history](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1472-design-browser-history) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -375,6 +376,7 @@ One problem → One pattern → One step forward.
 | [1300-sum-of-mutated-array-closest-to-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1901-find-a-peak-element-ii) |
@@ -440,6 +442,7 @@ One problem → One pattern → One step forward.
 | [0073-set-matrix-zeroes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0240-search-a-2d-matrix-ii) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1901-find-a-peak-element-ii) |
 | [2643-row-with-maximum-ones](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2643-row-with-maximum-ones) |
 ## Recursion
