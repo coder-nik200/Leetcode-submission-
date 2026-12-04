@@ -233,6 +233,7 @@ One problem → One pattern → One step forward.
 | [2418-sort-the-people](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2418-sort-the-people) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2643-row-with-maximum-ones](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2643-row-with-maximum-ones) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Hash Table
 |  |
@@ -256,6 +257,7 @@ One problem → One pattern → One step forward.
 | [0904-fruit-into-baskets](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0904-fruit-into-baskets) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2418-sort-the-people](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2418-sort-the-people) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## String
 |  |
 | ------- |
@@ -520,6 +522,7 @@ One problem → One pattern → One step forward.
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2487-remove-nodes-from-linked-list) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
