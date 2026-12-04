@@ -217,6 +217,7 @@ One problem → One pattern → One step forward.
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1300-sum-of-mutated-array-closest-to-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -279,6 +280,7 @@ One problem → One pattern → One step forward.
 | [0905-sort-array-by-parity](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0977-squares-of-a-sorted-array) |
+| [1300-sum-of-mutated-array-closest-to-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -368,6 +370,7 @@ One problem → One pattern → One step forward.
 | [0888-fair-candy-swap](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0888-fair-candy-swap) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1300-sum-of-mutated-array-closest-to-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
