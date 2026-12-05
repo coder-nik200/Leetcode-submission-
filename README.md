@@ -265,6 +265,7 @@ One problem → One pattern → One step forward.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0076-minimum-window-substring) |
+| [0392-is-subsequence](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0392-is-subsequence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2418-sort-the-people](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2418-sort-the-people) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -316,6 +317,7 @@ One problem → One pattern → One step forward.
 | [0287-find-the-duplicate-number](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0922-sort-array-by-parity-ii) |
@@ -430,6 +432,7 @@ One problem → One pattern → One step forward.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0152-maximum-product-subarray) |
+| [0392-is-subsequence](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0918-maximum-sum-circular-subarray) |
