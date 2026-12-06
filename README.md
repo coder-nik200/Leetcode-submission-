@@ -205,6 +205,7 @@ One problem → One pattern → One step forward.
 | [0410-split-array-largest-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0540-single-element-in-a-sorted-array) |
+| [0605-can-place-flowers](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0605-can-place-flowers) |
 | [0705-design-hashset](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0705-design-hashset) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0817-linked-list-components](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0817-linked-list-components) |
@@ -474,6 +475,7 @@ One problem → One pattern → One step forward.
 | [0011-container-with-most-water](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0410-split-array-largest-sum) |
+| [0605-can-place-flowers](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0605-can-place-flowers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Sliding Window
 |  |
