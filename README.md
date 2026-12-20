@@ -720,4 +720,8 @@ One problem → One pattern → One step forward.
 | ------- |
 | [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2487-remove-nodes-from-linked-list) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
