@@ -206,6 +206,7 @@ One problem → One pattern → One step forward.
 | [0485-max-consecutive-ones](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0605-can-place-flowers](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0605-can-place-flowers) |
+| [0643-maximum-average-subarray-i](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0643-maximum-average-subarray-i) |
 | [0705-design-hashset](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0705-design-hashset) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0817-linked-list-components](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0817-linked-list-components) |
@@ -485,6 +486,7 @@ One problem → One pattern → One step forward.
 | [0003-longest-substring-without-repeating-characters](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0904-fruit-into-baskets) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
