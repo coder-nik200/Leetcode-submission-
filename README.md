@@ -208,6 +208,7 @@ One problem → One pattern → One step forward.
 | [0605-can-place-flowers](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0643-maximum-average-subarray-i) |
 | [0705-design-hashset](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0705-design-hashset) |
+| [0724-find-pivot-index](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0817-linked-list-components](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0817-linked-list-components) |
 | [0875-koko-eating-bananas](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0875-koko-eating-bananas) |
@@ -495,6 +496,7 @@ One problem → One pattern → One step forward.
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0209-minimum-size-subarray-sum) |
 | [0410-split-array-largest-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0410-split-array-largest-sum) |
+| [0724-find-pivot-index](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0724-find-pivot-index) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1732-find-the-highest-altitude](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1732-find-the-highest-altitude) |
 ## Queue
