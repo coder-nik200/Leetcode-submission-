@@ -234,6 +234,7 @@ One problem → One pattern → One step forward.
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1929-concatenation-of-array) |
+| [1991-find-the-middle-index-in-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -499,6 +500,7 @@ One problem → One pattern → One step forward.
 | [0724-find-pivot-index](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0724-find-pivot-index) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1732-find-the-highest-altitude](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1732-find-the-highest-altitude) |
+| [1991-find-the-middle-index-in-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1991-find-the-middle-index-in-array) |
 ## Queue
 |  |
 | ------- |
