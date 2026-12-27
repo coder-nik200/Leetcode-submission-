@@ -220,6 +220,7 @@ One problem → One pattern → One step forward.
 | [0977-squares-of-a-sorted-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1019-next-greater-node-in-linked-list) |
+| [1207-unique-number-of-occurrences](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1207-unique-number-of-occurrences) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1300-sum-of-mutated-array-closest-to-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -263,6 +264,7 @@ One problem → One pattern → One step forward.
 | [0817-linked-list-components](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0817-linked-list-components) |
 | [0888-fair-candy-swap](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0904-fruit-into-baskets) |
+| [1207-unique-number-of-occurrences](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1207-unique-number-of-occurrences) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2418-sort-the-people](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2418-sort-the-people) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
