@@ -509,6 +509,7 @@ One problem → One pattern → One step forward.
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0918-maximum-sum-circular-subarray) |
+| [0933-number-of-recent-calls](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -584,6 +585,7 @@ One problem → One pattern → One step forward.
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0705-design-hashset) |
+| [0933-number-of-recent-calls](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
@@ -592,6 +594,7 @@ One problem → One pattern → One step forward.
 ## Data Stream
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0933-number-of-recent-calls) |
 | [1472-design-browser-history](https://github.com/coder-nik200/Leetcode-submission-/tree/master/1472-design-browser-history) |
 ## Newton's Method
 |  |
