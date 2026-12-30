@@ -639,6 +639,7 @@ One problem → One pattern → One step forward.
 | [0563-binary-tree-tilt](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0687-longest-univalue-path) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0872-leaf-similar-trees](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0872-leaf-similar-trees) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -682,6 +683,7 @@ One problem → One pattern → One step forward.
 | [0563-binary-tree-tilt](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0687-longest-univalue-path) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0872-leaf-similar-trees](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0872-leaf-similar-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -706,6 +708,7 @@ One problem → One pattern → One step forward.
 | [0563-binary-tree-tilt](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0687-longest-univalue-path) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0872-leaf-similar-trees](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0872-leaf-similar-trees) |
 ## DP on Trees
 |  |
 | ------- |
