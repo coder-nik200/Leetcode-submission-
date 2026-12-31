@@ -638,6 +638,7 @@ One problem → One pattern → One step forward.
 | [0543-diameter-of-binary-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0687-longest-univalue-path) |
+| [0700-search-in-a-binary-search-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0872-leaf-similar-trees](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0872-leaf-similar-trees) |
 ## Breadth-First Search
@@ -682,6 +683,7 @@ One problem → One pattern → One step forward.
 | [0543-diameter-of-binary-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0687-longest-univalue-path) |
+| [0700-search-in-a-binary-search-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0872-leaf-similar-trees](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0872-leaf-similar-trees) |
 ## Depth-First Search
@@ -730,6 +732,7 @@ One problem → One pattern → One step forward.
 | [0450-delete-node-in-a-bst](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0450-delete-node-in-a-bst) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0700-search-in-a-binary-search-tree](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Pigeonhole Principle
 |  |
