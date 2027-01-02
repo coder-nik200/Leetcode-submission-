@@ -330,6 +330,7 @@ One problem → One pattern → One step forward.
 | [0349-intersection-of-two-arrays](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0392-is-subsequence) |
+| [0633-sum-of-square-numbers](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0633-sum-of-square-numbers) |
 | [0876-middle-of-the-linked-list](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0922-sort-array-by-parity-ii) |
@@ -357,6 +358,7 @@ One problem → One pattern → One step forward.
 | [0441-arranging-coins](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0441-arranging-coins) |
 | [0445-add-two-numbers-ii](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0509-fibonacci-number) |
+| [0633-sum-of-square-numbers](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0633-sum-of-square-numbers) |
 | [2235-add-two-integers](https://github.com/coder-nik200/Leetcode-submission-/tree/master/2235-add-two-integers) |
 ## Binary Search
 |  |
@@ -383,6 +385,7 @@ One problem → One pattern → One step forward.
 | [0410-split-array-largest-sum](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0540-single-element-in-a-sorted-array) |
+| [0633-sum-of-square-numbers](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0633-sum-of-square-numbers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0875-koko-eating-bananas) |
 | [0888-fair-candy-swap](https://github.com/coder-nik200/Leetcode-submission-/tree/master/0888-fair-candy-swap) |
